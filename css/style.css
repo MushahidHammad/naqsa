@@ -265,3 +265,12 @@ input,select,textarea{background:var(--tint);border:1px solid rgba(132,115,100,.
 input:focus,select:focus,textarea:focus{border-color:var(--carbon)}
 label{margin-bottom:6px}
 @media(max-width:860px){.steps>div{padding:24px 22px}.rows>div{padding:26px 24px}.taupe>.wrap{padding:52px 22px}.slot.band{width:calc(100% - 56px)}}
+
+/* v21 */
+.book,.links .book-m a{font-family:var(--serif);font-weight:300;text-transform:uppercase;letter-spacing:.05em;font-size:.72rem}
+.vals a{border-bottom:1px solid var(--taupe)}
+.social{flex-wrap:wrap}
+.slot.side{aspect-ratio:21/8;max-width:none;margin-top:44px}
+.book-form{max-width:720px}
+@media(max-width:1250px){.book{padding:9px 16px}.links a{padding:9px 12px}}
+@media(max-width:700px){.slot.side{aspect-ratio:16/10}}
