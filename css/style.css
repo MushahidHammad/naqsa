@@ -274,3 +274,18 @@ label{margin-bottom:6px}
 .book-form{max-width:720px}
 @media(max-width:1250px){.book{padding:9px 16px}.links a{padding:9px 12px}}
 @media(max-width:700px){.slot.side{aspect-ratio:16/10}}
+
+/* v22: compact footer (about 60% of the previous height) */
+footer{padding:42px 0 22px}
+footer .top{gap:26px;padding-bottom:28px}
+footer img{height:34px}
+footer p{font-size:.9rem;line-height:1.55}
+footer .top>div:first-child p{margin-top:10px!important}
+footer ul.fnav{grid-template-columns:repeat(3,auto);gap:4px 24px;align-content:start}
+footer .fnav a{font-size:.78rem}
+footer .social{margin-top:10px;gap:18px}
+footer small{margin-top:18px;font-size:.8rem}
+@media(max-width:700px){footer{padding:54px 0 28px}footer .top{gap:32px;padding-bottom:30px}footer ul.fnav{gap:8px 18px}footer small{margin-top:20px}}
+
+.vals.two{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.vals.two{grid-template-columns:1fr}}
