@@ -4,7 +4,7 @@ const NAV=[["index.html","Home"],["about.html","About"],["services.html","Servic
 const page=location.pathname.split('/').pop()||'index.html';
 const dark=document.body.dataset.top!=='light';
 const h=document.getElementById('site-header');
-if(h)h.outerHTML=`<header id="hd" class="${dark?'':'onlight'}"><div class="wrap"><nav><a class="brand" href="index.html" aria-label="NAQSA home"><img id="lg" src="assets/logo-light.svg" alt="NAQSA"></a><button class="mb" id="mb" aria-expanded="false" aria-controls="lk">Menu</button><ul class="links" id="lk">${NAV.map(n=>`<li><a href="${n[0]}" class="${(n[0]===page||(page==='post.html'&&n[0]==='blog.html'))?'on':''}">${n[1]}</a></li>`).join('')}</ul></nav></div></header>`;
+if(h)h.outerHTML=`<header id="hd" class="${dark?'':'onlight'}"><div class="wrap"><nav><a class="brand" href="index.html" aria-label="NAQSA home"><img id="lg" src="assets/logo-light.svg" alt="NAQSA"></a><button class="mb" id="mb" aria-expanded="false" aria-controls="lk">Menu</button><ul class="links" id="lk">${NAV.map(n=>`<li><a href="${n[0]}" class="${(n[0]===page||(page==='post.html'&&n[0]==='blog.html'))?'on':''}">${n[1]}</a></li>`).join('')}<li class="book-m"><a href="contact.html?topic=consultation">Book a consultation</a></li></ul><a class="book" href="contact.html?topic=consultation">Book a consultation</a></nav></div></header>`;
 const f=document.getElementById('site-footer');
 if(f)f.outerHTML=`<footer><div class="wrap"><div class="top"><div><img src="assets/logo-light.svg" alt="NAQSA"><p style="margin-top:16px;color:#c4bcb0;max-width:300px">Architecture and interior design studio.</p></div><ul class="fnav">${NAV.map(n=>`<li><a href="${n[0]}">${n[1]}</a></li>`).join('')}</ul><div><p><a href="mailto:info@naqsa.co">info@naqsa.co</a></p><p><a href="tel:+923322367373">+92 332 2367373</a></p><p>Johar Town, Lahore</p><div class="social"></div></div></div><small>© <span id="y"></span> NAQSA. All rights reserved.</small></div></footer>`;
 document.getElementById('y').textContent=new Date().getFullYear();
@@ -47,3 +47,6 @@ if(!reduce){
  const mk=document.querySelector('.hero .mark');
  if(mk)addEventListener('scroll',()=>{mk.style.setProperty('--py',Math.min(scrollY,700)*0.12+'px')},{passive:true});
 }
+
+const topic=new URLSearchParams(location.search).get('topic'),tsel=document.getElementById('t');
+if(topic==='consultation'&&tsel)tsel.value='Consultation';
