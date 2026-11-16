@@ -198,3 +198,25 @@ h1.post-title{font-family:var(--sans);text-transform:none;letter-spacing:0;font-
  .hero{min-height:100vh;align-items:flex-end;padding:0 0 8vh}
  .hero .mark{height:70vh;right:-20vw;top:50%;bottom:auto;opacity:.6;transform:translateY(calc(-50% + var(--py,0px)))}}
 @media(prefers-reduced-motion:reduce){.hero .mark path{fill-opacity:.35}}
+
+/* header menu: centred links, white hover, CONTACT as a white button */
+header nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.brand{grid-column:1;justify-self:start}
+.links{grid-column:2;justify-self:center}
+.mb{grid-column:3;justify-self:end}
+.links a{transition:color .3s,border-color .3s,background-color .3s}
+.links a:hover,.links a.on{color:#fff;border-color:#fff}
+.links li:last-child a{background:#fff;color:var(--carbon);border:1px solid #fff;padding:9px 24px}
+.links li:last-child a:hover,.links li:last-child a.on{background:var(--linen);border-color:var(--linen);color:var(--carbon)}
+@media(max-width:1100px){.links{gap:22px}.links li:last-child a{padding:8px 18px}}
+@media(max-width:860px){
+ header nav{display:flex;justify-content:space-between}
+ .links li:last-child a{display:inline-block;margin-top:10px;padding:10px 26px}
+ .links a:hover,.links a.on{border-color:transparent}
+ .links li:last-child a.on{border-color:#fff}}
+@media(max-width:860px){
+ .links{grid-column:auto;justify-self:auto;gap:0;left:0;right:0;width:auto}
+ .links li{list-style:none}
+ .links a{padding:12px 0}
+ .links li:last-child a{padding:10px 26px}
+}
