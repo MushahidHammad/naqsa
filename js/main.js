@@ -39,7 +39,7 @@ if(pb){const p=POSTS[(+new URLSearchParams(location.search).get('id')||1)-1]||PO
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!reduce){
  const groups=['.rows','.vals','.steps','.posts','.svc'];
- const sel='.slot,section h2,section .lead,.statement,.rows>div,.vals>div,.steps>div,.post,.split>div,.cols>div,.taupe .btn,.article p,.taupe p';
+ const sel='.slot,.contact-grid>div,section h2,section .lead,.statement,.rows>div,.vals>div,.steps>div,.post,.split>div,.cols>div,.taupe .btn,.article p,.taupe p';
  document.querySelectorAll(sel).forEach(el=>{el.classList.add('rv');const par=el.parentElement;
   const sib=[...par.children].filter(c=>c.classList.contains('rv'));el.style.setProperty('--d',(sib.indexOf(el)*0.12)+'s')});
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(()=>t.style.setProperty('--d','0s'),1300)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});

@@ -289,3 +289,21 @@ footer small{margin-top:18px;font-size:.8rem}
 
 .vals.two{grid-template-columns:repeat(2,1fr)}
 @media(max-width:860px){.vals.two{grid-template-columns:1fr}}
+
+/* v24: contact page layout */
+.contact-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;margin-top:10px}
+.c-card{background:var(--tint);border-radius:var(--r);padding:34px 36px}
+.c-row{display:flex;align-items:center;gap:18px;padding:20px 0;border-bottom:1px solid rgba(25,24,24,.12)}
+.c-row:first-child{padding-top:0}
+.c-row.c-last{border-bottom:0;padding-bottom:6px;align-items:flex-start}
+.c-ico{flex:none;width:48px;height:48px;border-radius:50%;background:rgba(132,115,100,.22);display:grid;place-items:center;color:var(--carbon)}
+.c-row small{display:block;color:var(--taupe-d);font-size:.82rem;letter-spacing:.05em}
+.c-row a{font-size:1.15rem;border-bottom:1px solid var(--taupe)}
+.c-row .social{margin-top:8px}.c-row .social a{font-size:.78rem;border:0}
+.c-note{margin-top:14px;color:#4a4643;font-size:.92rem}
+.taupe-card{background:#6a5b4e;color:var(--linen);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.taupe-card h3{font-size:1.35rem;margin-bottom:12px}
+.taupe-card p{color:var(--linen);margin-bottom:26px}
+.taupe-card .btn::before{background:var(--linen)}
+.taupe-card .btn:hover{background:none;color:var(--carbon);border-color:var(--linen)}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}.c-card{padding:28px 24px}}
